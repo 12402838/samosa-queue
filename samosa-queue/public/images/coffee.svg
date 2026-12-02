@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#EAD7FF"/><stop offset="1" stop-color="#9D4EDD"/></linearGradient></defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <circle cx="330" cy="70" r="65" fill="#fff" opacity=".25"/>
+  <ellipse cx="200" cy="268" rx="90" ry="14" fill="#240046" opacity=".3"/>
+  <path d="M140,95 L260,95 L248,255 Q200,268 152,255 Z" fill="#FFFFFF" opacity=".55" stroke="#fff" stroke-width="3"/>
+  <path d="M146,150 L254,150 L248,255 Q200,268 152,255 Z" fill="#6F4518"/>
+  <path d="M143,120 L257,120 L254,150 L146,150 Z" fill="#C79A6A"/>
+  <path d="M141,100 L259,100 L257,120 L143,120 Z" fill="#FFF3E0"/>
+  <path d="M150,200 L250,200" stroke="#8B5A2B" stroke-width="6" opacity=".6"/>
+  <rect x="165" y="130" width="12" height="100" rx="6" fill="#fff" opacity=".35"/>
+  <path d="M150,95 Q165,45 200,50 Q235,45 250,95 Z" fill="#FFF8F0" stroke="#E8D5C0" stroke-width="3"/>
+  <path d="M175,60 Q200,30 225,60" fill="#FFF8F0" stroke="#E8D5C0" stroke-width="3"/>
+  <path d="M215,20 L245,150" stroke="#E63946" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="190" cy="140" r="5" fill="#fff" opacity=".6"/><circle cx="225" cy="170" r="6" fill="#fff" opacity=".5"/><circle cx="195" cy="215" r="5" fill="#fff" opacity=".5"/>
+</svg>

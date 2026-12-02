@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE8C2"/><stop offset="1" stop-color="#FFC971"/></linearGradient>
+  </defs>
+  <rect width="640" height="480" rx="32" fill="url(#sky)"/>
+  <circle cx="540" cy="80" r="46" fill="#FFF6E5" opacity=".8"/>
+  <!-- awning -->
+  <g>
+    <rect x="60" y="70" width="520" height="26" fill="#7A1F1F"/>
+    <path d="M60,96 h520 v36 q-21.7,24 -43.3,0 q-21.7,24 -43.4,0 q-21.7,24 -43.3,0 q-21.7,24 -43.4,0 q-21.7,24 -43.3,0 q-21.7,24 -43.4,0 q-21.7,24 -43.3,0 q-21.7,24 -43.4,0 q-21.7,24 -43.3,0 q-21.7,24 -43.4,0 q-21.7,24 -43.3,0 q-21.7,24 -43.4,0 Z" fill="#FFF6E5"/>
+    <g fill="#E63946">
+      <rect x="60" y="96" width="43.3" height="48"/><rect x="146.6" y="96" width="43.3" height="48"/><rect x="233.2" y="96" width="43.3" height="48"/><rect x="319.8" y="96" width="43.3" height="48"/><rect x="406.4" y="96" width="43.3" height="48"/><rect x="493" y="96" width="43.3" height="48"/>
+    </g>
+    <rect x="60" y="96" width="520" height="2" fill="#7A1F1F" opacity=".3"/>
+  </g>
+  <!-- counter -->
+  <rect x="60" y="210" width="520" height="150" rx="10" fill="#8D5524"/>
+  <rect x="60" y="210" width="520" height="24" rx="10" fill="#B87333"/>
+  <rect x="80" y="250" width="480" height="90" rx="8" fill="#6B3E17"/>
+  <!-- samosa pyramid -->
+  <polygon points="130,206 170,150 210,206" fill="#F4B13E" stroke="#9A5B0B" stroke-width="3"/>
+  <polygon points="190,206 230,150 270,206" fill="#F4B13E" stroke="#9A5B0B" stroke-width="3"/>
+  <polygon points="160,152 200,100 240,152" fill="#F4B13E" stroke="#9A5B0B" stroke-width="3" opacity="0"/>
+  <!-- chai kettle -->
+  <rect x="340" y="150" width="80" height="58" rx="12" fill="#C0C7D0" stroke="#7B8794" stroke-width="3"/>
+  <path d="M420,165 q30,0 30,22" fill="none" stroke="#7B8794" stroke-width="8" stroke-linecap="round"/>
+  <path d="M365,138 q-10,-16 0,-28 M390,138 q-10,-16 0,-28" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" opacity=".8"/>
+  <!-- token sign -->
+  <rect x="470" y="140" width="90" height="66" rx="10" fill="#FFF6E5" stroke="#7A1F1F" stroke-width="4"/>
+  <text x="515" y="165" font-family="sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#7A1F1F">NOW SERVING</text>
+  <text x="515" y="196" font-family="sans-serif" font-size="28" font-weight="900" text-anchor="middle" fill="#E63946">#107</text>
+  <!-- vendor -->
+  <circle cx="300" cy="178" r="22" fill="#F1C27D"/><rect x="278" y="196" width="44" height="30" rx="10" fill="#2D6A4F"/>
+  <path d="M280,170 q20,-34 40,0 Z" fill="#fff"/>
+  <!-- queue of students -->
+  <g>
+    <circle cx="110" cy="330" r="22" fill="#F1C27D"/><rect x="86" y="350" width="48" height="90" rx="22" fill="#4361EE"/>
+    <circle cx="190" cy="340" r="22" fill="#C68642"/><rect x="166" y="360" width="48" height="80" rx="22" fill="#F72585"/>
+    <circle cx="270" cy="332" r="22" fill="#E0AC69"/><rect x="246" y="352" width="48" height="88" rx="22" fill="#2A9D8F"/>
+    <circle cx="350" cy="342" r="22" fill="#8D5524"/><rect x="326" y="362" width="48" height="78" rx="22" fill="#F9C74F"/>
+    <circle cx="430" cy="334" r="22" fill="#F1C27D"/><rect x="406" y="354" width="48" height="86" rx="22" fill="#9D4EDD"/>
+    <circle cx="510" cy="340" r="22" fill="#C68642"/><rect x="486" y="360" width="48" height="80" rx="22" fill="#E76F51"/>
+  </g>
+  <!-- token chips above heads -->
+  <g font-family="sans-serif" font-weight="800" font-size="14" text-anchor="middle">
+    <rect x="86" y="290" width="48" height="24" rx="12" fill="#E63946"/><text x="110" y="307" fill="#fff">#108</text>
+    <rect x="166" y="300" width="48" height="24" rx="12" fill="#E63946"/><text x="190" y="317" fill="#fff">#109</text>
+    <rect x="246" y="292" width="48" height="24" rx="12" fill="#E63946"/><text x="270" y="309" fill="#fff">#110</text>
+    <rect x="326" y="302" width="48" height="24" rx="12" fill="#E63946"/><text x="350" y="319" fill="#fff">#111</text>
+  </g>
+  <rect x="0" y="440" width="640" height="40" fill="#7A1F1F" opacity=".12"/>
+</svg>
